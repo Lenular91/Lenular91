@@ -53,9 +53,8 @@
 ### CONTACT
 
 <p>
-  <a href="https://mateparty.fr"><img src="https://img.shields.io/badge/MATEPARTY.FR-000000?style=for-the-badge&logo=googlechrome&logoColor=FF00FF" alt="MateParty" /></a>
-  <a href="https://www.linkedin.com/in/TON-PROFIL"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:TON-MAIL"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00F0FF" alt="Email" /></a>
+  <a href="[https://www.linkedin.com/in/TON-PROFIL](https://www.linkedin.com/in/antoine-benjamin-pierrot-714a62295/)"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:benjaminpierrotantoine@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00F0FF" alt="Email" /></a>
 </p>
 
 </div>
