@@ -51,17 +51,25 @@
 
 <br/>
 
+<img src="./assets/section-projets.svg" width="100%" alt="Projets" />
+
+<a href="https://github.com/Lenular91/MineControl"><img src="./assets/projet-minecontrol.svg" width="100%" alt="MineControl : application Windows pour gérer des serveurs Minecraft" /></a>
+
+<a href="https://quel-jeu-me-correspond.vercel.app"><img src="./assets/projet-quel-jeu.svg" width="100%" alt="Quel jeu me correspond ? : recommandation de jeux vidéo" /></a>
+
+<a href="https://portfolio-antoine-benjamin-pierrot.vercel.app/#projects"><img src="./assets/projet-eoos.svg" width="100%" alt="EOOS National Charts : application de stage au LOCEAN" /></a>
+
+<br/><br/>
+
 <img src="./assets/section-stats.svg" width="100%" alt="Activité" />
 
 <div align="center">
 
-<img alt="Statistiques GitHub" height="170" src="https://github-readme-stats.vercel.app/api?username=Lenular91&show_icons=true&rank_icon=github&locale=fr&hide=issues&include_all_commits=true&bg_color=0a0a12&title_color=ff4f45&text_color=c9cbd4&icon_color=4ef2f7&border_color=7d222a&ring_color=fcee0a" />
+<img alt="Statistiques GitHub" height="170" src="https://github-readme-stats.vercel.app/api?username=Lenular91&show_icons=true&rank_icon=github&locale=fr&hide=issues,commits&bg_color=0a0a12&title_color=ff4f45&text_color=c9cbd4&icon_color=4ef2f7&border_color=7d222a&ring_color=fcee0a" />
 <img alt="Langages les plus utilisés" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lenular91&layout=compact&langs_count=6&hide=batchfile,inno%20setup,mako&locale=fr&bg_color=0a0a12&title_color=ff4f45&text_color=c9cbd4&icon_color=4ef2f7&border_color=7d222a&ring_color=fcee0a" />
 
 <img alt="Série de contributions" src="https://streak-stats.demolab.com/?user=Lenular91&locale=fr&background=0a0a12&border=7d222a&stroke=7d222a&ring=ff4f45&fire=fcee0a&currStreakNum=4ef2f7&sideNums=f2f2f2&currStreakLabel=4ef2f7&sideLabels=ff4f45&dates=8a8d99" />
 
-<!-- Généré chaque nuit par .github/workflows/snake.yml -->
-<img alt="Snake des contributions" width="100%" src="https://raw.githubusercontent.com/Lenular91/Lenular91/output/github-snake-netrunner.svg" />
 
 </div>
 

@@ -8,7 +8,7 @@
   </style>
   <defs><clipPath id="c"><rect x="358" y="28" width="822" height="8"/></clipPath></defs>
   <path d="M0 8H92L104 20V56H12L0 44Z" fill="#fcee0a"/>
-  <text x="52" y="44" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#0a0a12">02</text>
+  <text x="52" y="44" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#0a0a12">03</text>
   <text x="120" y="46" class="bold" font-size="30" fill="#ff4f45" textLength="210" lengthAdjust="spacingAndGlyphs">ACTIVITÉ</text>
   <g clip-path="url(#c)"><g class="run">
     <path d="M334 32H1204" stroke="#7d222a" stroke-width="2" stroke-dasharray="12 12"/>
