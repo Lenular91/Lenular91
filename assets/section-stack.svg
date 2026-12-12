@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Arsenal">
+  <style>
+    .mono{font-family:'Cascadia Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Courier New',monospace}
+    .bold{font-family:'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif;font-weight:900}
+    .run{animation:run 3s linear infinite}
+    @keyframes run{from{transform:translateX(0)}to{transform:translateX(24px)}}
+    @media (prefers-reduced-motion:reduce){.run{animation:none}}
+  </style>
+  <defs><clipPath id="c"><rect x="338" y="28" width="842" height="8"/></clipPath></defs>
+  <path d="M0 8H92L104 20V56H12L0 44Z" fill="#fcee0a"/>
+  <text x="52" y="44" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#0a0a12">01</text>
+  <text x="120" y="46" class="bold" font-size="30" fill="#ff4f45" textLength="190" lengthAdjust="spacingAndGlyphs">ARSENAL</text>
+  <g clip-path="url(#c)"><g class="run">
+    <path d="M314 32H1204" stroke="#7d222a" stroke-width="2" stroke-dasharray="12 12"/>
+  </g></g>
+  <path d="M1061 6H1200V26H1071Z" fill="#0a0a12"/>
+  <text x="1180" y="21" text-anchor="end" class="mono" font-size="12" letter-spacing="3" fill="#4ef2f7">STACK.SYS</text>
+  <path d="M1180 32H1196V48" fill="none" stroke="#4ef2f7" stroke-width="2"/>
+</svg>

@@ -1,106 +1,78 @@
 <div align="center">
 
-<!-- ============================== BANNIÈRE ============================== -->
-
-<img
-  src="https://media.giphy.com/media/U3qYN8S0j3bpK/giphy.gif"
-  width="100%"
-  height="150"
-  alt=""
-/>
-
-<br/>
-
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=Salut%2C+c'est+AntoineBP+!;Dev+Web+Full-Stack;Mast%C3%A8re+Ing%C3%A9nierie+du+Web"
-    alt="Salut, c'est AntoineBP !"
-  />
+<a href="https://portfolio-antoine-benjamin-pierrot.vercel.app">
+  <img src="./assets/banner.svg" width="100%" alt="Antoine Benjamin Pierrot, développeur web full-stack, recherche une alternance 2026 - 2028" />
 </a>
-
-<br/>
-
-<img
-  src="https://komarev.com/ghpvc/?username=Lenular91&label=VUES+DU+PROFIL&color=ff00ff&style=for-the-badge"
-  alt="Vues du profil"
-/>
 
 <br/><br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" />
+<a href="https://portfolio-antoine-benjamin-pierrot.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-ff4f45?style=for-the-badge&logo=vercel&logoColor=0a0a12" /></a>
+<img alt="Vues du profil" src="https://komarev.com/ghpvc/?username=Lenular91&label=VUES&color=170d15&style=for-the-badge" />
 
+</div>
 
-<!-- ============================== TECH STACK ============================== -->
+<br/>
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2000&pause=99999&color=FF00FF&center=true&vCenter=true&repeat=false&width=400&height=40&lines=MA+TECH+STACK"
-  alt="MA TECH STACK"
-/>
+<img src="./assets/section-stack.svg" width="100%" alt="Stack" />
+
+<div align="center">
 
 <p>
-  <img alt="TypeScript"   src="https://img.shields.io/badge/TYPESCRIPT-2b213a?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img alt="JavaScript"   src="https://img.shields.io/badge/JAVASCRIPT-2b213a?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img alt="React"        src="https://img.shields.io/badge/REACT-2b213a?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="React Native" src="https://img.shields.io/badge/REACT_NATIVE-2b213a?style=for-the-badge&logo=expo&logoColor=white" />
-  <img alt="Node.js"      src="https://img.shields.io/badge/NODE.JS-2b213a?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+  <img alt="FRONT" src="https://img.shields.io/badge/FRONT-fcee0a?style=for-the-badge&labelColor=fcee0a" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-170d15?style=for-the-badge&logo=typescript&logoColor=4ef2f7" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-170d15?style=for-the-badge&logo=javascript&logoColor=4ef2f7" />
+  <img alt="React" src="https://img.shields.io/badge/React-170d15?style=for-the-badge&logo=react&logoColor=4ef2f7" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-170d15?style=for-the-badge&logo=nextdotjs&logoColor=4ef2f7" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-170d15?style=for-the-badge&logo=tailwindcss&logoColor=4ef2f7" />
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-170d15?style=for-the-badge&logo=vite&logoColor=4ef2f7" />
 </p>
 
 <p>
-  <img alt="HTML5"        src="https://img.shields.io/badge/HTML5-2b213a?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img alt="CSS"          src="https://img.shields.io/badge/CSS3-2b213a?style=for-the-badge&logo=css&logoColor=2965F1" />
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/TAILWIND-2b213a?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
-  <img alt="Docker"       src="https://img.shields.io/badge/DOCKER-2b213a?style=for-the-badge&logo=docker&logoColor=2496ED" />
-  <img alt="Vercel"       src="https://img.shields.io/badge/VERCEL-2b213a?style=for-the-badge&logo=vercel&logoColor=white" />
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" />
-
-
-<!-- ============================== STATISTIQUES ============================== -->
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2000&pause=99999&color=00F0FF&center=true&vCenter=true&repeat=false&width=400&height=40&lines=STATISTIQUES"
-  alt="STATISTIQUES"
-/>
-
-<p>
-  <img alt="Détails du profil"   src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lenular91&theme=synthwave" />
+  <img alt="BACK" src="https://img.shields.io/badge/BACK-fcee0a?style=for-the-badge&labelColor=fcee0a" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-170d15?style=for-the-badge&logo=python&logoColor=4ef2f7" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-170d15?style=for-the-badge&logo=fastapi&logoColor=4ef2f7" />
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-170d15?style=for-the-badge&logo=php&logoColor=4ef2f7" />
+  <img alt="Django" src="https://img.shields.io/badge/Django-170d15?style=for-the-badge&logo=django&logoColor=4ef2f7" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-170d15?style=for-the-badge&logo=nodedotjs&logoColor=4ef2f7" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-170d15?style=for-the-badge&logo=postgresql&logoColor=4ef2f7" />
 </p>
 
 <p>
-  <img alt="Langages par repo"   src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Lenular91&theme=synthwave" />
-  <img alt="Langages par commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Lenular91&theme=synthwave" />
+  <img alt="OUTILS" src="https://img.shields.io/badge/OUTILS-fcee0a?style=for-the-badge&labelColor=fcee0a" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-170d15?style=for-the-badge&logo=docker&logoColor=4ef2f7" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-170d15?style=for-the-badge&logo=git&logoColor=4ef2f7" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-170d15?style=for-the-badge&logo=githubactions&logoColor=4ef2f7" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-170d15?style=for-the-badge&logo=linux&logoColor=4ef2f7" />
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-170d15?style=for-the-badge&logo=figma&logoColor=4ef2f7" />
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-170d15?style=for-the-badge&logo=vercel&logoColor=4ef2f7" />
 </p>
 
-<p>
-  <img alt="Stats"               src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lenular91&theme=synthwave" />
-  <img alt="Heures de commit"    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Lenular91&theme=synthwave&utcOffset=1" />
-</p>
+</div>
+
+<br/>
+
+<img src="./assets/section-stats.svg" width="100%" alt="Activité" />
+
+<div align="center">
+
+<img alt="Statistiques GitHub" height="170" src="https://github-readme-stats.vercel.app/api?username=Lenular91&show_icons=true&rank_icon=github&locale=fr&hide=issues&include_all_commits=true&bg_color=0a0a12&title_color=ff4f45&text_color=c9cbd4&icon_color=4ef2f7&border_color=7d222a&ring_color=fcee0a" />
+<img alt="Langages les plus utilisés" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lenular91&layout=compact&langs_count=6&hide=batchfile,inno%20setup,mako&locale=fr&bg_color=0a0a12&title_color=ff4f45&text_color=c9cbd4&icon_color=4ef2f7&border_color=7d222a&ring_color=fcee0a" />
+
+<img alt="Série de contributions" src="https://streak-stats.demolab.com/?user=Lenular91&locale=fr&background=0a0a12&border=7d222a&stroke=7d222a&ring=ff4f45&fire=fcee0a&currStreakNum=4ef2f7&sideNums=f2f2f2&currStreakLabel=4ef2f7&sideLabels=ff4f45&dates=8a8d99" />
 
 <!-- Généré chaque nuit par .github/workflows/snake.yml -->
-<img
-  src="https://raw.githubusercontent.com/Lenular91/Lenular91/output/github-snake-dark.svg"
-  width="100%"
-  alt="Snake des contributions"
-/>
+<img alt="Snake des contributions" width="100%" src="https://raw.githubusercontent.com/Lenular91/Lenular91/output/github-snake-netrunner.svg" />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" />
+</div>
 
+<br/>
 
-<!-- ============================== CONTACT ============================== -->
+<img src="./assets/section-contact.svg" width="100%" alt="Contact" />
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2000&pause=99999&color=FF00FF&center=true&vCenter=true&repeat=false&width=400&height=40&lines=CONTACT"
-  alt="CONTACT"
-/>
+<div align="center">
 
-<p>
-  <a href="https://www.linkedin.com/in/antoine-benjamin-pierrot-714a62295/">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-2b213a?style=for-the-badge&logo=linkedin&logoColor=00F0FF" />
-  </a>
-  <a href="mailto:benjaminpierrotantoine@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/EMAIL-2b213a?style=for-the-badge&logo=gmail&logoColor=FF00FF" />
-  </a>
-</p>
+<a href="https://www.linkedin.com/in/antoine-benjamin-pierrot-714a62295/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-170d15?style=for-the-badge&logo=linkedin&logoColor=4ef2f7" /></a>
+<a href="mailto:benjaminpierrotantoine@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--MAIL-170d15?style=for-the-badge&logo=gmail&logoColor=ff4f45" /></a>
+<a href="https://portfolio-antoine-benjamin-pierrot.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-170d15?style=for-the-badge&logo=googlechrome&logoColor=fcee0a" /></a>
 
 </div>

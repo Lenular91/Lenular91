@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Antoine Benjamin Pierrot</title>
+  <desc id="d">Développeur web full-stack, Mastère Ingénierie du Web à l'ESGI, recherche une alternance 2026 - 2028.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ff4f45" stroke-opacity=".07"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000" fill-opacity=".35"/>
+    </pattern>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4ef2f7" stop-opacity="0"/>
+      <stop offset=".85" stop-color="#4ef2f7" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#4ef2f7" stop-opacity=".35"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <path d="M0 0H1168L1200 32V340H32L0 308Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono{font-family:'Cascadia Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Courier New',monospace}
+    .bold{font-family:'Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif;font-weight:900}
+    .sweep{animation:sweep 6s linear infinite}
+    @keyframes sweep{from{transform:translateY(-120px)}to{transform:translateY(360px)}}
+    .g1{animation:g1 5s steps(1) infinite}
+    .g2{animation:g2 5s steps(1) infinite}
+    @keyframes g1{0%,86%,100%{opacity:0;transform:none}88%{opacity:.9;transform:translate(-6px,0)}91%{opacity:.9;transform:translate(4px,2px)}94%{opacity:0}}
+    @keyframes g2{0%,87%,100%{opacity:0;transform:none}89%{opacity:.9;transform:translate(6px,-2px)}92%{opacity:.9;transform:translate(-3px,0)}95%{opacity:0}}
+    .l{opacity:0;animation:cycle 12s infinite}
+    .l2{animation-delay:4s}.l3{animation-delay:8s}
+    @keyframes cycle{0%{opacity:0}3%,30%{opacity:1}33%,100%{opacity:0}}
+    .blink{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){
+      .sweep,.g1,.g2,.blink{animation:none}.g1,.g2{opacity:0}
+      .l{animation:none}.l1{opacity:1}
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="#0a0a12"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <rect class="sweep" y="0" width="1200" height="120" fill="url(#sweep)"/>
+    <!-- bande rouge en biais -->
+    <path d="M880 0H1200V340H760Z" fill="#170d15"/>
+    <path d="M880 0H892L772 340H760Z" fill="#ff4f45" fill-opacity=".85"/>
+    <path d="M904 0H910L790 340H784Z" fill="#ff4f45" fill-opacity=".35"/>
+    <rect width="1200" height="340" fill="url(#scan)"/>
+  </g>
+
+  <!-- cadre à coins coupés -->
+  <path d="M1 1H1167.5L1199 32.5V339H32.5L1 307.5Z" fill="none" stroke="#ff4f45" stroke-width="2"/>
+  <path d="M1168 1L1199 32" stroke="#fcee0a" stroke-width="4"/>
+  <path d="M1 308L32 339" stroke="#fcee0a" stroke-width="4"/>
+
+  <!-- onglet jaune -->
+  <path d="M48 0H360L344 30H48Z" fill="#fcee0a"/>
+  <text x="62" y="20" class="mono" font-size="13" font-weight="700" fill="#0a0a12" letter-spacing="2">NET.ID // LENULAR91</text>
+
+  <!-- statut -->
+  <g class="mono" font-size="13" letter-spacing="2">
+    <rect class="blink" x="604" y="11" width="9" height="9" fill="#4ef2f7"/>
+    <text x="622" y="20" fill="#4ef2f7">EN LIGNE</text>
+    <text x="730" y="20" fill="#8a8d99">ÎLE-DE-FRANCE</text>
+  </g>
+
+  <!-- nom -->
+  <g class="bold">
+    <text x="48" y="122" font-size="64" fill="#f2f2f2" textLength="330" lengthAdjust="spacingAndGlyphs">ANTOINE</text>
+    <g class="g1" fill="#4ef2f7">
+      <text x="48" y="206" font-size="76" textLength="690" lengthAdjust="spacingAndGlyphs">BENJAMIN PIERROT</text>
+    </g>
+    <g class="g2" fill="#fcee0a">
+      <text x="48" y="206" font-size="76" textLength="690" lengthAdjust="spacingAndGlyphs">BENJAMIN PIERROT</text>
+    </g>
+    <text x="48" y="206" font-size="76" fill="#ff4f45" textLength="690" lengthAdjust="spacingAndGlyphs">BENJAMIN PIERROT</text>
+  </g>
+
+  <!-- ligne de commande qui change -->
+  <g class="mono" font-size="20" letter-spacing="1">
+    <text x="48" y="262" fill="#fcee0a">&gt;</text>
+    <text class="l l1" x="72" y="262" fill="#4ef2f7">Développeur web full-stack</text>
+    <text class="l l2" x="72" y="262" fill="#4ef2f7">Mastère Ingénierie du Web, ESGI</text>
+    <text class="l l3" x="72" y="262" fill="#4ef2f7">Recherche une alternance 2026 - 2028</text>
+  </g>
+
+  <!-- pied -->
+  <path d="M48 292H700" stroke="#7d222a"/>
+  <g class="mono" font-size="12" letter-spacing="2" fill="#8a8d99">
+    <text x="48" y="314">BUT INFORMATIQUE / IUT D'ORSAY</text>
+    <text x="400" y="314">REACT / TYPESCRIPT / PYTHON</text>
+  </g>
+
+  <!-- code-barres -->
+  <g fill="#fcee0a" transform="translate(944 246)">
+    <rect x="0" width="4" height="56"/><rect x="8" width="2" height="56"/><rect x="14" width="6" height="56"/>
+    <rect x="24" width="2" height="56"/><rect x="30" width="2" height="56"/><rect x="36" width="8" height="56"/>
+    <rect x="48" width="2" height="56"/><rect x="54" width="4" height="56"/><rect x="62" width="2" height="56"/>
+    <rect x="68" width="6" height="56"/><rect x="78" width="2" height="56"/><rect x="84" width="4" height="56"/>
+    <rect x="92" width="2" height="56"/><rect x="98" width="8" height="56"/><rect x="110" width="2" height="56"/>
+    <rect x="116" width="4" height="56"/><rect x="124" width="2" height="56"/><rect x="130" width="6" height="56"/>
+    <rect x="140" width="2" height="56"/><rect x="146" width="4" height="56"/><rect x="154" width="2" height="56"/>
+    <rect x="160" width="6" height="56"/><rect x="170" width="2" height="56"/><rect x="176" width="4" height="56"/>
+    <rect x="184" width="2" height="56"/><rect x="190" width="8" height="56"/><rect x="202" width="2" height="56"/>
+  </g>
+  <text x="944" y="320" class="mono" font-size="11" letter-spacing="3" fill="#8a8d99">ABP-WEB-2026</text>
+
+  <!-- repères HUD -->
+  <g stroke="#4ef2f7" stroke-width="2" fill="none">
+    <path d="M944 64V48H960"/><path d="M1136 48H1152V64"/>
+    <path d="M944 196V212H960"/><path d="M1136 212H1152V196"/>
+  </g>
+  <g class="mono" fill="#4ef2f7" font-size="12" letter-spacing="2">
+    <text x="966" y="88">PROFIL</text>
+    <text x="966" y="112" fill="#f2f2f2" font-size="15">Dev full-stack</text>
+    <text x="966" y="140">CIBLE</text>
+    <text x="966" y="164" fill="#f2f2f2" font-size="15">Alternance</text>
+    <text x="966" y="186" fill="#8a8d99" font-size="12">Bac+5, 2026 - 2028</text>
+  </g>
+</svg>
