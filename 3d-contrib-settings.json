@@ -1,0 +1,19 @@
+{
+  "type": "normal",
+  "fileName": "profile-netrunner.svg",
+  "backgroundColor": "#0a0a12",
+  "foregroundColor": "#c9cbd4",
+  "strongColor": "#ff4f45",
+  "weakColor": "#8a8d99",
+  "radarColor": "#4ef2f7",
+  "contribColors": ["#170d15", "#7d222a", "#c23a35", "#ff4f45", "#fcee0a"],
+  "growingAnimation": true,
+  "l10n": {
+    "commit": "commits",
+    "repo": "dépôts",
+    "review": "revues",
+    "pullreq": "PR",
+    "issue": "issues",
+    "contrib": "contributions"
+  }
+}

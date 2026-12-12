@@ -57,7 +57,7 @@
 
 <a href="https://quel-jeu-me-correspond.vercel.app"><img src="./assets/projet-quel-jeu.svg" width="100%" alt="Quel jeu me correspond ? : recommandation de jeux vidéo" /></a>
 
-<a href="https://portfolio-antoine-benjamin-pierrot.vercel.app/#projects"><img src="./assets/projet-eoos.svg" width="100%" alt="EOOS National Charts : application de stage au LOCEAN" /></a>
+<a href="https://lenular91.github.io/sncf-data-viz/"><img src="./assets/projet-sncf.svg" width="100%" alt="SNCF Analytics : observatoire de la fréquentation des gares SNCF" /></a>
 
 <br/><br/>
 
@@ -69,6 +69,9 @@
 <img alt="Langages les plus utilisés" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lenular91&layout=compact&langs_count=6&hide=batchfile,inno%20setup,mako&locale=fr&bg_color=0a0a12&title_color=ff4f45&text_color=c9cbd4&icon_color=4ef2f7&border_color=7d222a&ring_color=fcee0a" />
 
 <img alt="Série de contributions" src="https://streak-stats.demolab.com/?user=Lenular91&locale=fr&background=0a0a12&border=7d222a&stroke=7d222a&ring=ff4f45&fire=fcee0a&currStreakNum=4ef2f7&sideNums=f2f2f2&currStreakLabel=4ef2f7&sideLabels=ff4f45&dates=8a8d99" />
+
+<!-- Généré chaque nuit par .github/workflows/profile-3d.yml -->
+<img alt="Contributions en 3D" width="100%" src="./profile-3d-contrib/profile-netrunner.svg" />
 
 
 </div>
